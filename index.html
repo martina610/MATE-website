@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DRYLL — Media Kit</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,400;0,700;0,900;1,900&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <a href="#" class="nav-logo">DRYLL</a>
+    <ul class="nav-links">
+      <li><a href="#about">Story</a></li>
+      <li><a href="#products">Products</a></li>
+      <li><a href="#lifestyle">Community</a></li>
+      <li><a href="#events">Events</a></li>
+      <li><a href="#press">Press Kit</a></li>
+      <li><a href="#contact" class="btn-nav">Contact</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#about" class="mobile-link">Story</a></li>
+      <li><a href="#products" class="mobile-link">Products</a></li>
+      <li><a href="#lifestyle" class="mobile-link">Community</a></li>
+      <li><a href="#events" class="mobile-link">Events</a></li>
+      <li><a href="#press" class="mobile-link">Press Kit</a></li>
+      <li><a href="#contact" class="mobile-link">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-slider">
+      <div class="hero-slide active" style="background-image: url('images/hero1.jpg')"></div>
+      <div class="hero-slide" style="background-image: url('images/hero2.jpg')"></div>
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow reveal">Performance Hydration</p>
+      <h1 class="hero-title reveal">DRYLL</h1>
+      <p class="hero-sub reveal">Zero Sugar. Zero Caffeine.<br>Pure Electrolyte Power.</p>
+      <div class="hero-cta reveal">
+        <a href="#products" class="btn-primary">Explore Products</a>
+        <a href="#press" class="btn-secondary">Download Press Kit</a>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+    <div class="hero-dots">
+      <span class="dot active" data-slide="0"></span>
+      <span class="dot" data-slide="1"></span>
+    </div>
+  </section>
+
+  <!-- STATS BAR -->
+  <section id="stats">
+    <div class="stats-grid">
+      <div class="stat-item reveal">
+        <span class="stat-number" data-target="0">0</span>
+        <span class="stat-label">Sugar</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item reveal">
+        <span class="stat-number" data-target="3">0</span>
+        <span class="stat-label">Flavors</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item reveal">
+        <span class="stat-number" data-target="3">0</span>
+        <span class="stat-label">Electrolytes</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item reveal">
+        <span class="stat-number" data-target="0">0</span>
+        <span class="stat-label">Caffeine</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="about-grid">
+      <div class="about-image reveal-left">
+        <img src="images/athlete.jpg" alt="DRYLL Athlete" />
+        <div class="about-image-label">DRYLL IN ACTION</div>
+      </div>
+      <div class="about-text reveal-right">
+        <p class="section-eyebrow">Our Story</p>
+        <h2 class="section-title">Built for those<br>who go further.</h2>
+        <p class="body-text">DRYLL was born on the roads of Berlin — for runners, riders, and athletes who demand more from their hydration without the sugar crash or artificial stimulants.</p>
+        <p class="body-text">Every can is packed with sodium, magnesium, and potassium — the three electrolytes your body actually loses when you push hard.</p>
+        <div class="about-pills">
+          <span class="pill">Natrium</span>
+          <span class="pill">Magnesium</span>
+          <span class="pill">Kalium</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section id="products">
+    <div class="section-header">
+      <p class="section-eyebrow reveal">The Line-Up</p>
+      <h2 class="section-title reveal">Three Flavors.<br>One Mission.</h2>
+    </div>
+    <div class="products-grid">
+      <div class="product-card reveal" data-flavor="peach">
+        <div class="product-image-wrap">
+          <img src="images/products.jpg" alt="DRYLL Cans" class="product-img" />
+          <div class="product-color-bar" style="background:#F4A460;"></div>
+        </div>
+        <div class="product-info">
+          <h3 class="product-name">Salty Peach</h3>
+          <p class="product-type">Electrolyte · Performance Hydration</p>
+          <ul class="product-claims">
+            <li>Zero Sugar</li>
+            <li>Zero Caffeine</li>
+            <li>330ml</li>
+          </ul>
+        </div>
+      </div>
+      <div class="product-card reveal" data-flavor="watermelon">
+        <div class="product-image-wrap">
+          <img src="images/products.jpg" alt="DRYLL Cans" class="product-img" />
+          <div class="product-color-bar" style="background:#5DBB63;"></div>
+        </div>
+        <div class="product-info">
+          <h3 class="product-name">Salty Watermelon</h3>
+          <p class="product-type">Electrolyte · Performance Hydration</p>
+          <ul class="product-claims">
+            <li>Zero Sugar</li>
+            <li>Zero Caffeine</li>
+            <li>330ml</li>
+          </ul>
+        </div>
+      </div>
+      <div class="product-card reveal" data-flavor="cherry">
+        <div class="product-image-wrap">
+          <img src="images/products.jpg" alt="DRYLL Cans" class="product-img" />
+          <div class="product-color-bar" style="background:#C0392B;"></div>
+        </div>
+        <div class="product-info">
+          <h3 class="product-name">Salty Cherry</h3>
+          <p class="product-type">Electrolyte · Performance Hydration</p>
+          <ul class="product-claims">
+            <li>Zero Sugar</li>
+            <li>Zero Caffeine</li>
+            <li>330ml</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LIFESTYLE / COMMUNITY -->
+  <section id="lifestyle">
+    <div class="lifestyle-inner">
+      <div class="lifestyle-text reveal">
+        <p class="section-eyebrow">Community</p>
+        <h2 class="section-title">Run with us.</h2>
+        <p class="body-text">DRYLL shows up where athletes do — at starting lines, finish lines, and every hard mile in between. We partner with events, clubs, and individuals who share our obsession with performance.</p>
+        <a href="#contact" class="btn-primary">Become a Partner</a>
+      </div>
+      <div class="lifestyle-mosaic reveal-right">
+        <div class="mosaic-item large">
+          <img src="images/lifestyle1.jpg" alt="DRYLL Community" />
+        </div>
+        <div class="mosaic-item small">
+          <img src="images/event.jpg" alt="DRYLL Event" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EVENTS -->
+  <section id="events">
+    <div class="section-header">
+      <p class="section-eyebrow reveal">Activations</p>
+      <h2 class="section-title reveal">We were there.</h2>
+    </div>
+    <div class="events-list">
+      <div class="event-item reveal">
+        <div class="event-left">
+          <span class="event-number">01</span>
+          <div>
+            <h3 class="event-name">Berlin Halbmarathon</h3>
+            <p class="event-detail">Official Hydration Partner · Berlin, DE</p>
+          </div>
+        </div>
+        <div class="event-tag">Completed</div>
+      </div>
+      <div class="event-item reveal">
+        <div class="event-left">
+          <span class="event-number">02</span>
+          <div>
+            <h3 class="event-name">Urban Trail Series</h3>
+            <p class="event-detail">Activation & Sampling · Multiple Cities</p>
+          </div>
+        </div>
+        <div class="event-tag">Completed</div>
+      </div>
+      <div class="event-item reveal">
+        <div class="event-left">
+          <span class="event-number">03</span>
+          <div>
+            <h3 class="event-name">Your Event Here</h3>
+            <p class="event-detail">Partner with DRYLL at your next race or event</p>
+          </div>
+        </div>
+        <a href="#contact" class="event-tag event-tag-open">Get in Touch →</a>
+      </div>
+    </div>
+    <div class="event-image-full reveal">
+      <img src="images/event.jpg" alt="DRYLL Berlin Halbmarathon" />
+      <div class="event-image-caption">DRYLL · Berlin Halbmarathon</div>
+    </div>
+  </section>
+
+  <!-- PRESS KIT -->
+  <section id="press">
+    <div class="press-inner">
+      <div class="press-text reveal">
+        <p class="section-eyebrow">Media & Press</p>
+        <h2 class="section-title">Everything you<br>need to tell<br>our story.</h2>
+        <p class="body-text">Our press kit includes high-resolution product images, brand guidelines, logos, fact sheets, and founder bios.</p>
+      </div>
+      <div class="press-assets reveal-right">
+        <div class="asset-card">
+          <div class="asset-icon">⬇</div>
+          <div class="asset-info">
+            <h4>Brand Logo Pack</h4>
+            <p>SVG, PNG — Light & Dark</p>
+          </div>
+          <a href="#" class="asset-download" onclick="showComingSoon(event)">Download</a>
+        </div>
+        <div class="asset-card">
+          <div class="asset-icon">⬇</div>
+          <div class="asset-info">
+            <h4>Product Photography</h4>
+            <p>Hi-Res JPG — All Flavors</p>
+          </div>
+          <a href="#" class="asset-download" onclick="showComingSoon(event)">Download</a>
+        </div>
+        <div class="asset-card">
+          <div class="asset-icon">⬇</div>
+          <div class="asset-info">
+            <h4>Brand Guidelines</h4>
+            <p>PDF — Colors, Fonts, Usage</p>
+          </div>
+          <a href="#" class="asset-download" onclick="showComingSoon(event)">Download</a>
+        </div>
+        <div class="asset-card">
+          <div class="asset-icon">⬇</div>
+          <div class="asset-info">
+            <h4>Fact Sheet & Story</h4>
+            <p>PDF — Brand overview</p>
+          </div>
+          <a href="#" class="asset-download" onclick="showComingSoon(event)">Download</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="contact-inner">
+      <div class="contact-text reveal">
+        <p class="section-eyebrow">Get In Touch</p>
+        <h2 class="section-title">Let's work<br>together.</h2>
+        <p class="body-text">Press inquiries, partnership opportunities, event activations — we'd love to hear from you.</p>
+        <div class="contact-details">
+          <div class="contact-row">
+            <span class="contact-label">Press</span>
+            <a href="mailto:press@dryll.com" class="contact-value">press@dryll.com</a>
+          </div>
+          <div class="contact-row">
+            <span class="contact-label">Partnerships</span>
+            <a href="mailto:partners@dryll.com" class="contact-value">partners@dryll.com</a>
+          </div>
+          <div class="contact-row">
+            <span class="contact-label">Instagram</span>
+            <a href="https://instagram.com/dryll" target="_blank" class="contact-value">@dryll</a>
+          </div>
+        </div>
+      </div>
+      <form class="contact-form reveal-right" id="contactForm">
+        <div class="form-group">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Your name" required />
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="your@email.com" required />
+        </div>
+        <div class="form-group">
+          <label for="subject">Inquiry Type</label>
+          <select id="subject" name="subject">
+            <option value="">Select type...</option>
+            <option value="press">Press / Media</option>
+            <option value="partnership">Partnership</option>
+            <option value="event">Event Activation</option>
+            <option value="other">Other</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" placeholder="Tell us about your project..."></textarea>
+        </div>
+        <button type="submit" class="btn-primary btn-full">Send Message</button>
+        <p class="form-success" id="formSuccess">Message sent! We'll be in touch.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-logo">DRYLL</div>
+      <p class="footer-tagline">Performance Hydration · Zero Sugar · Zero Caffeine</p>
+      <div class="footer-links">
+        <a href="#about">Story</a>
+        <a href="#products">Products</a>
+        <a href="#press">Press</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <p class="footer-copy">&copy; 2026 DRYLL. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- TOAST -->
+  <div class="toast" id="toast">Files coming soon — contact us directly for assets.</div>
+
+  <script src="script.js"></script>
+</body>
+</html>

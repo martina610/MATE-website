@@ -1,0 +1,11 @@
+Place your 4 images in this folder with these exact filenames:
+
+  hero1.jpg     → B&W photo of the two women with DRYLL bottles (used in the hero slider)
+  hero2.jpg     → B&W photo of the man with the DRYLL flask and running vest (hero slider)
+  athlete.jpg   → B&W photo of the man with the DRYLL flask (used in the "Our Story" section)
+  products.jpg  → Color photo of the 3 DRYLL cans (Salty Peach, Salty Watermelon, Salty Cherry)
+  lifestyle1.jpg → B&W photo of the two women (used in the Community mosaic)
+  event.jpg     → B&W photo of the crushed DRYLL can on asphalt (Berlin Halbmarathon)
+
+Note: The same images can be reused under multiple names.
+For example, you can copy hero1.jpg and rename it lifestyle1.jpg.
